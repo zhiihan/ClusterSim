@@ -28,6 +28,9 @@ Live Web Application: [https://clustersim.app](https://clustersim.app)
 - **3D Grid Visualization (`grid3d_app.py`)**:
   - Interactive 3D lattice cluster state simulation and visualization.
 
+- **Browser version (`web/`)**:
+  - The 2D simulator as a static web page: GraphSim compiled to WebAssembly, no server needed. See [web/README.md](web/README.md).
+
 ## Installation
 
 ### Prerequisites
