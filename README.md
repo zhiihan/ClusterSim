@@ -25,8 +25,8 @@ Live Web Application: [https://clustersim.app](https://clustersim.app)
   - **Move Log & String Export**: Track step-by-step move history and load/export graph state string representations.
   - **Styling & Export Options**: Customize node labels, preset Cytoscape shapes, snap nodes to a grid, and export to SVG or JSON.
 
-- **Browser version (`web/`)**:
-  - The 2D simulator as a static web page: GraphSim compiled to WebAssembly, no server needed. See [web/README.md](web/README.md).
+- **Browser version**:
+  - The 2D simulator as a static web page, with GraphSim compiled to WebAssembly and no server, now lives in [zhiihan/graphsim-wasm](https://github.com/zhiihan/graphsim-wasm). It will replace the Dash app.
 
 ## Installation
 
