@@ -1,0 +1,3 @@
+[submodule "web/wasm/graphsim"]
+	path = web/wasm/graphsim
+	url = https://github.com/zhiihan/GraphSim.git
