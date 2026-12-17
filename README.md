@@ -25,9 +25,6 @@ Live Web Application: [https://clustersim.app](https://clustersim.app)
   - **Move Log & String Export**: Track step-by-step move history and load/export graph state string representations.
   - **Styling & Export Options**: Customize node labels, preset Cytoscape shapes, snap nodes to a grid, and export to SVG or JSON.
 
-- **3D Grid Visualization (`grid3d_app.py`)**:
-  - Interactive 3D lattice cluster state simulation and visualization.
-
 - **Browser version (`web/`)**:
   - The 2D simulator as a static web page: GraphSim compiled to WebAssembly, no server needed. See [web/README.md](web/README.md).
 
@@ -55,7 +52,7 @@ uv sync
 
 ## Quick Start
 
-### 1. Launch the 2D Graph Simulator
+### Launch the 2D Graph Simulator
 
 ```bash
 python graph2d_app.py
@@ -74,14 +71,6 @@ Open your browser and navigate to `http://127.0.0.1:8050/`.
 - **Ctrl + $C$ / Ctrl + $V$**: Copy and paste/duplicate selected nodes
 - **Ctrl + $Z$ / Ctrl + $Y$**: Undo / Redo
 
-### 2. Launch the 3D Grid Simulator
-
-```bash
-python grid3d_app.py
-```
-
-Open your browser and navigate to `http://127.0.0.1:8050/`.
-
 ---
 
 ## Project Structure
@@ -95,11 +84,9 @@ ClusterSim/
 │           ├── cluster_state.py     # Core ClusterState stabilizer simulation engine
 │           └── frontend_cluster_state.py # 2D layout adapter (metadata, groups, undo stack)
 │   └── components/
-│       ├── components_2d/           # Dash 2D UI components (action panel, Cytoscape, figure)
-│       └── components_3d/           # Dash 3D UI components
+│       └── components_2d/           # Dash 2D UI components (action panel, Cytoscape, figure)
 ├── tests/                           # Pytest test suite
 ├── graph2d_app.py                   # 2D Dash Application Entry Point
-├── grid3d_app.py                    # 3D Dash Application Entry Point
 ├── pyproject.toml                   # Project configuration & dependencies
 └── README.md                        # Documentation
 ```

@@ -13,7 +13,6 @@ Subpackages
    :maxdepth: 4
 
    components.components_2d
-   components.components_3d
 
 Submodules
 ----------
