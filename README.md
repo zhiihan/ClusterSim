@@ -1,6 +1,6 @@
 <!-- SPHINX-START -->
 
-**This package will be deprecated in the future and will be migrating to zhiihan/graphsim-wasm.**
+**This package is deprecated and will be migrating to zhiihan/graphsim-wasm.**
 
 # ClusterSim 
 
